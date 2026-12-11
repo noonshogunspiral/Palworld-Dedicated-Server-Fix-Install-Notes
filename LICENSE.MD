@@ -6,18 +6,17 @@ Palworld Dedicated Server Fix — Windows setup and configuration · Premium wor
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Palworld Dedicated Server Fix Install Notes** for Windows.
+> **This is the download page.** Use the link below to get **Palworld Dedicated Server Fix Install Notes** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ybeohbucfck.moltora.com](https://ybeohbucfck.moltora.com/)** |
-| **Full URL** | `https://ybeohbucfck.moltora.com/` |
+| **Direct link** | **[Install](https://gegswgzdsyq.nelkora.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ybeohbucfck.moltora.com](https://ybeohbucfck.moltora.com/)** in your browser
+1. Open **[Link](https://gegswgzdsyq.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Palworld Dedicated Server Fix — Windows setup and configuration · Premium wor
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **palworlddedicatedserverfix.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
